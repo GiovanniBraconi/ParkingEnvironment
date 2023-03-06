@@ -1,0 +1,47 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1675093396",
+        "python_version": "3.8.16 (default, Jan 17 2023, 22:25:28) [MSC v.1916 64 bit (AMD64)]",
+        "command_line_arguments": "D:\\Anaconda\\envs\\mlagents2\\Scripts\\mlagents-learn",
+        "mlagents_version": "0.30.0",
+        "mlagents_envs_version": "0.30.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "1.13.1",
+        "numpy_version": "1.23.5",
+        "end_time_seconds": "1675093428"
+    },
+    "total": 32.178782500000004,
+    "count": 1,
+    "self": 0.003917400000005955,
+    "children": {
+        "run_training.setup": {
+            "total": 0.07169540000000296,
+            "count": 1,
+            "self": 0.07169540000000296
+        },
+        "TrainerController.start_learning": {
+            "total": 32.103169699999995,
+            "count": 1,
+            "self": 0.0003978999999816324,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 32.1027562,
+                    "count": 1,
+                    "self": 32.1027562
+                },
+                "trainer_threads": {
+                    "total": 2.300000005561742e-06,
+                    "count": 1,
+                    "self": 2.300000005561742e-06
+                },
+                "TrainerController._save_models": {
+                    "total": 1.3300000006211121e-05,
+                    "count": 1,
+                    "self": 1.3300000006211121e-05
+                }
+            }
+        }
+    }
+}
