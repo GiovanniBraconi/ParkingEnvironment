@@ -1,0 +1,89 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1678294158",
+        "python_version": "3.7.16 (default, Jan 17 2023, 16:06:28) [MSC v.1916 64 bit (AMD64)]",
+        "command_line_arguments": "C:\\Users\\thump\\anaconda3\\envs\\mlagents\\Scripts\\mlagents-learn trainer_settings.yaml --run-id=Run03 --num-envs=5 --env=Builds\\Build03 --no-graphics --base-port=5233 --resume",
+        "mlagents_version": "0.29.0",
+        "mlagents_envs_version": "0.29.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "1.13.1+cpu",
+        "numpy_version": "1.21.2",
+        "end_time_seconds": "1678294174"
+    },
+    "total": 15.559052399999999,
+    "count": 1,
+    "self": 1.1903951,
+    "children": {
+        "run_training.setup": {
+            "total": 0.5604728000000003,
+            "count": 1,
+            "self": 0.5604728000000003
+        },
+        "TrainerController.start_learning": {
+            "total": 13.8081845,
+            "count": 1,
+            "self": 0.00014239999999965391,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 13.628610400000001,
+                    "count": 1,
+                    "self": 5.369397999999999,
+                    "children": {
+                        "demo_to_buffer": {
+                            "total": 8.259212400000003,
+                            "count": 2,
+                            "self": 0.00021490000000490284,
+                            "children": {
+                                "load_demonstration": {
+                                    "total": 0.1341526999999978,
+                                    "count": 2,
+                                    "self": 0.1282230999999978,
+                                    "children": {
+                                        "read_file": {
+                                            "total": 0.005929599999999979,
+                                            "count": 2,
+                                            "self": 0.005929599999999979
+                                        }
+                                    }
+                                },
+                                "make_demo_buffer": {
+                                    "total": 8.1248448,
+                                    "count": 2,
+                                    "self": 1.4167291000001345,
+                                    "children": {
+                                        "steps_from_proto": {
+                                            "total": 6.7081156999998655,
+                                            "count": 32620,
+                                            "self": 3.5695817000001657,
+                                            "children": {
+                                                "_process_rank_one_or_two_observation": {
+                                                    "total": 3.1385339999996997,
+                                                    "count": 130480,
+                                                    "self": 3.1385339999996997
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "TrainerController._save_models": {
+                    "total": 0.17943169999999853,
+                    "count": 1,
+                    "self": 0.009183000000000163,
+                    "children": {
+                        "RLTrainer._checkpoint": {
+                            "total": 0.17024869999999837,
+                            "count": 1,
+                            "self": 0.17024869999999837
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
