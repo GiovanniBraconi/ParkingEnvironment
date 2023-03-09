@@ -9,7 +9,7 @@ NullGfxDevice:
     Renderer: Null Device
     Vendor:   Unity Technologies
 Begin MonoManager ReloadAssembly
-- Completed reload, in  0.408 seconds
+- Completed reload, in  4.079 seconds
 ERROR: Shader Sprites/Default shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
 Microsoft Media Foundation video decoding to texture disabled: graphics device is Null, only Direct3D 11 and Direct3D 12 (only on desktop) are supported for hardware-accelerated video decoding.
 ERROR: Shader Sprites/Mask shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
@@ -21,7 +21,7 @@ ERROR: Shader Standard shader is not supported on this GPU (none of subshaders/f
 WARNING: Shader Unsupported: 'Standard' - All subshaders removed
 WARNING: Shader Did you use #pragma only_renderers and omit this platform?
 WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
-UnloadTime: 2.465800 ms
+UnloadTime: 0.734200 ms
 Fallback handler could not load library C:/Users/thump/Desktop/AIParking/Parking Environment/Builds/Build03/Parking Environment_Data/Mono/libcoreclr.so
 Fallback handler could not load library C:/Users/thump/Desktop/AIParking/Parking Environment/Builds/Build03/Parking Environment_Data/Mono/libcoreclr.so.dll
 Fallback handler could not load library C:/Users/thump/Desktop/AIParking/Parking Environment/Builds/Build03/Parking Environment_Data/Mono/libcoreclr.so
@@ -40,10 +40,14 @@ Fallback handler could not load library C:/Users/thump/Desktop/AIParking/Parking
 Fallback handler could not load library C:/Users/thump/Desktop/AIParking/Parking Environment/Builds/Build03/Parking Environment_Data/Mono/libSystem.dylib
 Fallback handler could not load library C:/Users/thump/Desktop/AIParking/Parking Environment/Builds/Build03/Parking Environment_Data/Mono/libSystem.dylib.dll
 Fallback handler could not load library C:/Users/thump/Desktop/AIParking/Parking Environment/Builds/Build03/Parking Environment_Data/Mono/libSystem.dylib
+failed to get 100ns ticks
 Car
 Car
 Car
+Car parked!
+Car parked!
 Car
+Car parked!
 Car
 Car
 Car
@@ -64,35 +68,54 @@ Car
 Car
 Car
 Car
+Car parked!
+Car parked!
 Car
 Car
+Car parked!
 Car
 Car
+Car parked!
+Car parked!
+Car parked!
 Car
 Car
+Car parked!
 Car
 Car
 Car
+Car parked!
 Car
 Car
+Car parked!
 Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
+Car parked!
 Car
 Car
 Car
+Car parked!
 Car
 Car
 Car
 Car
 Car
+Car parked!
+Car parked!
+Car parked!
+Car parked!
 Car
 Car
 Car
 Car
+Car parked!
+Car parked!
+Car parked!
 Car
 Car
 Car
@@ -100,8 +123,12 @@ Car
 Car
 Car
 Car
+Car parked!
+Car parked!
+Car parked!
 Car
 Car
+Car parked!
 Car
 Car
 Car
@@ -117,13 +144,17 @@ Car
 Car
 Car
 Car
+Car parked!
 Car
+Car parked!
 Car
+Car parked!
 Car
 Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
 Car
@@ -131,8 +162,10 @@ Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
+Car parked!
 Car
 Car
 Car
@@ -141,13 +174,20 @@ Car
 Car
 Car
 Car
+Car parked!
+Car parked!
 Car
+Car parked!
 Car
 Car
 Car
 Car
+Car parked!
 Car
+Car parked!
 Car
+Car parked!
+Car parked!
 Car
 Car
 Car
@@ -162,12 +202,18 @@ Car
 Car
 Car
 Car
+Car parked!
 Car
+Car parked!
+Car parked!
 Car
+Car parked!
 Car
 Car
 Car
 Car
+Car parked!
+Car parked!
 Car
 Car
 Car
@@ -186,6 +232,7 @@ Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
 Car
@@ -198,6 +245,7 @@ Car
 Car
 Car
 Car
+Wall
 Car
 Car
 Car
@@ -207,10 +255,13 @@ Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
+Car parked!
 Car
 Car
+Car parked!
 Car
 Car
 Car
@@ -220,6 +271,7 @@ Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
 Car
@@ -229,6 +281,7 @@ Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
 Car
@@ -238,8 +291,10 @@ Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
+Car parked!
 Car
 Car
 Car
@@ -260,14 +315,18 @@ Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
 Car
 Car
 Car
+Car parked!
+Car parked!
 Car
 Car
 Car
+Car parked!
 Car
 Car
 Car
@@ -280,6 +339,9 @@ Car
 Car
 Car
 Car
+Car parked!
+Car parked!
+Car parked!
 Car
 Car
 Car
@@ -291,6 +353,7 @@ Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
 Car
@@ -298,9 +361,12 @@ Car
 Car
 Car
 Car
+Car parked!
 Car
+Car parked!
 Car
 Car
+Car parked!
 Car
 Car
 Car
@@ -313,6 +379,7 @@ Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
 Car
@@ -363,15 +430,18 @@ Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
 Car
@@ -382,6 +452,7 @@ Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
 Car
@@ -398,44 +469,57 @@ Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
 Car
+Car parked!
+Car parked!
 Car
 Car
 Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
+Car parked!
 Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
 Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
+Car parked!
 Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
+Car parked!
 Car
 Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
 Car
+Car parked!
 Car
+Car parked!
 Car
 Car
 Car
@@ -448,10 +532,14 @@ Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
+Car parked!
 Car
 Car
+Car parked!
+Car parked!
 Car
 Car
 Car
@@ -460,22 +548,31 @@ Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
+Car parked!
 Car
+Car parked!
 Car
+Car parked!
 Car
 Car
 Car
+Car parked!
+Car parked!
+Car parked!
 Car
 Car
 Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
 Car
+Car parked!
 Car
 Car
 Car
@@ -488,12 +585,15 @@ Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
 Car
+Car parked!
 Car
 Car
 Car
+Car parked!
 Car
 Car
 Car
@@ -504,6 +604,7 @@ Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
 Car
@@ -521,9 +622,14 @@ Car
 Car
 Car
 Car
+Car parked!
+Car parked!
+Car parked!
 Car
 Car
+Car parked!
 Car
+Car parked!
 Car
 Car
 Car
@@ -533,12 +639,14 @@ Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
 Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
 Car
@@ -550,60 +658,127 @@ Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
+Car parked!
 Car
 Car
 Car
 Car
 Car
 Car
+Car parked!
+Car parked!
+Car parked!
 Car
+Car parked!
 Car
+Car parked!
+Car parked!
+Car parked!
 Car
+Car parked!
 Car
 Car
+Car parked!
+Car parked!
+Car parked!
+Car parked!
+Car parked!
+Car parked!
 Car
 Car
+Car parked!
 Car
+Car parked!
+Car parked!
 Car
 Car
+Car parked!
+Car parked!
+Car parked!
+Car parked!
+Car parked!
 Car
+Car parked!
+Car parked!
+Car parked!
 Car
 Car
+Car parked!
 Car
 Car
+Car parked!
 Car
+Car parked!
 Car
+Car parked!
+Car parked!
+Car parked!
+Car parked!
+Car parked!
+Car parked!
+Car parked!
+Car parked!
+Car parked!
+Car parked!
+Car parked!
+Car parked!
 Car
+Car parked!
 Car
+Car parked!
 Car
+Car parked!
 Car
+Car parked!
+Car parked!
 Car
 Car
 Car
 Car
+Car parked!
+Car parked!
 Car
+Car parked!
+Car parked!
 Car
+Car parked!
 Car
 Car
+Car parked!
+Car parked!
+Car parked!
 Car
 Car
 Car
+Car parked!
 Car
+Car parked!
 Car
+Car parked!
 Car
+Car parked!
 Car
 Car
 Car
+Car parked!
 Car
 Car
+Car parked!
 Car
+Car parked!
 Car
+Car parked!
 Car
 Car
 Car
 Car
+Car parked!
+Car parked!
+Car parked!
+Car parked!
 Car
 Car
 Car
@@ -612,37 +787,83 @@ Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
 Car
+Car parked!
+Car parked!
 Car
 Car
+Car parked!
+Car parked!
+Car parked!
+Car parked!
 Car
+Car parked!
+Car parked!
 Car
+Car parked!
 Car
+Car parked!
 Car
+Car parked!
+Car parked!
+Car parked!
 Car
 Car
+Car parked!
+Car parked!
+Car parked!
 Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
 Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
 Car
 Car
 Car
+Car parked!
 Car
 Car
 Car
 Car
 Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car parked!
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car parked!
+Car parked!
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car parked!
 Car
 Car
 Car
@@ -682,6 +903,377 @@ Wall
 Car
 Car
 Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car parked!
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car parked!
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car parked!
+Car
+Car
+Car parked!
+Car
+Car
+Car
+Car
+Car
+Car
+Car parked!
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car parked!
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car parked!
+Car
+Car
+Car parked!
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car parked!
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car parked!
+Car
+Car parked!
+Car
+Wall
+Wall
+Car
+Car
+Wall
+Car
+Wall
+Car
+Car
+Car
+Car
+Car parked!
+Car
+Wall
+Car
+Car
+Car parked!
+Car
+Wall
+Car
+Car
+Car parked!
+Car
+Car
+Car parked!
+Car
+Car parked!
+Car
+Car
+Car parked!
+Car
+Car
+Wall
+Wall
+Car
+Car
+Car
+Car parked!
+Car
+Car
+Car parked!
+Car parked!
+Car
+Car
+Car
+Car parked!
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car parked!
+Car parked!
+Car
+Car parked!
+Car parked!
+Car
+Car
+Wall
+Car
+Car
+Wall
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car parked!
+Car
+Car
+Car
+Car
+Car parked!
+Car parked!
+Car
+Car
+Car
+Car parked!
+Car parked!
+Car parked!
+Car
+Car
+Wall
+Car
+Car parked!
+Car
+Car
+Wall
+Car
+Car
+Car
+Car
+Wall
+Car
+Car
+Car
+Car
+Car parked!
+Car
+Car
+Car parked!
+Car
+Car
+Car parked!
+Car parked!
+Car
+Car
+Car parked!
+Car
+Car
+Car
+Car
+Car
+Car
+Car parked!
+Car parked!
+Car
+Car
+Car parked!
+Car parked!
+Car
+Car parked!
+Car
+Car parked!
+Car
+Car
+Car
+Car
+Car
+Car parked!
+Car
+Car parked!
+Car parked!
+Car parked!
+Car parked!
+Car
+Car parked!
+Car parked!
+Car parked!
+Wall
+Car parked!
+Car
+Car parked!
+Car
+Car
+Car
+Car
+Car
+Car parked!
+Car
+Car parked!
+Car parked!
+Car
+Car
+Car
+Wall
+Car
+Car
+Car
+Car parked!
+Car
+Car
+Car
+Car
+Car
+Car
+Car parked!
+Wall
+Car
+Car
+Car
+Car parked!
+Car
+Car
+Car parked!
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car parked!
+Car
+Car
+Car
+Car
+Car parked!
+Car
+Car
+Wall
 Wall
 Car
 Car
@@ -695,6 +1287,202 @@ Car
 Car
 Car
 Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car parked!
+Wall
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Wall
+Car
+Car
+Car
+Car
+Car
+Car parked!
+Car
+Car parked!
+Car
+Car
+Car
+Car
+Car parked!
+Car parked!
+Car parked!
+Car
+Car parked!
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car parked!
+Car
+Car
+Car
+Car parked!
+Car
+Car
+Car parked!
+Car
+Car parked!
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Wall
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car parked!
+Car
+Wall
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car parked!
+Car
+Car
+Car parked!
+Car
+Car
+Car
+Car
+Car
+Car parked!
+Car
+Car
+Car parked!
+Car parked!
+Car
+Car parked!
+Car parked!
+Car
+Car parked!
+Car
+Car parked!
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car parked!
+Car
+Wall
+Car parked!
+Car
+Car
+Car
+Car parked!
+Car parked!
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car parked!
+Car parked!
+Car parked!
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car parked!
+Car parked!
+Car
+Car
+Car
+Car
+Car parked!
+Car parked!
+Car parked!
+Car
+Car parked!
+Car
+Car
+Car
+Car
+Car
+Car parked!
+Car
+Car
+Wall
+Car
+Car
+Car
+Car
+Car
+Wall
+Car
+Car
+Car
+Car
+Car
+Wall
+Car
+Car
+Car
+Car
+Wall
+Car
+Car
+Car parked!
+Car
+Car
+Car parked!
+Car
+Car
+Car
+Car
+Car parked!
+Car
+Car
+Car
 Wall
 Car
 Car
@@ -719,60 +1507,6 @@ Car
 Car
 Car
 Car
-Car parked!
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
 Car
 Car
 Car
@@ -788,8 +1522,10 @@ Car parked!
 Car
 Car
 Car
+Car parked!
 Car
 Car
+Wall
 Car
 Car
 Car
@@ -802,112 +1538,8 @@ Car parked!
 Car
 Car
 Car
-Car
-Car
-Car
-Car
 Car parked!
-Car
-Car
 Car parked!
-Car
-Car
-Car
-Car parked!
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
 Car
 Car
 Car
@@ -916,32 +1548,8 @@ Car
 Car
 Car parked!
 Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
-Car
 Car parked!
 Car parked!
-Car
-Car
-Car parked!
-Car parked!
-Car parked!
-Car
-Car
-Car
-Car parked!
-Car
-Car
-Car
-Car
-Car parked!
-Car
 Car parked!
 Car parked!
 Car
@@ -954,55 +1562,52 @@ Car
 Car
 Car parked!
 Car
-Car parked!
-Car
-Car parked!
-Car
-Car
-Car parked!
-Car
-Car parked!
-Car
-Car
-Car
-Car
-Car
 Car
 Car
 Car
 Car parked!
 Car
 Car parked!
-Car
-Car parked!
-Car
-Car
 Car parked!
 Car parked!
 Car parked!
-Car
-Car
+Car parked!
+Car parked!
+Car parked!
 Car
 Car parked!
 Car
-Car
-Car
-Car
-Car
+Car parked!
+Car parked!
+Car parked!
 Car
 Car parked!
 Car parked!
 Car
 Car
 Car
+Car parked!
+Car parked!
 Car
+Car parked!
 Car
+Car parked!
+Car parked!
+Car parked!
+Car parked!
+Car parked!
+Car parked!
+Wall
+Car parked!
+Car parked!
 Car
+Car parked!
+Car parked!
+Car parked!
+Car parked!
 Car
-Car
-Car
-Car
-Car
+Car parked!
+Car parked!
 Car parked!
 Car
 Car
@@ -1010,6 +1615,59 @@ Car
 Car
 Car
 Car
+Car parked!
+Car parked!
+Car
+Car parked!
+Car
+Car
+Car
+Car
+Car
+Car parked!
+Car
+Car
+Car parked!
+Car
+Car
+Car
+Car
+Car parked!
+Car
+Car parked!
+Car parked!
+Car parked!
+Car parked!
+Car
+Car parked!
+Car parked!
+Car parked!
+Car
+Wall
+Car
+Car
+Car parked!
+Car
+Car
+Car
+Wall
+Car
+Car
+Car
+Car parked!
+Car
+Car parked!
+Wall
+Car parked!
+Car parked!
+Car
+Car parked!
+Car
+Car
+Car
+Car
+Car
+Wall
 Car
 Car
 Car
@@ -1020,6 +1678,86 @@ Car
 Car
 Car
 Car
+Car parked!
+Car parked!
+Car
+Car
+Car
+Wall
+Car
+Car
+Car
+Car
+Car parked!
+Car
+Car parked!
+Car parked!
+Car
+Car
+Wall
+Car
+Car parked!
+Car parked!
+Car
+Car parked!
+Car
+Car
+Car
+Car
+Car
+Wall
+Car
+Car
+Car
+Car
+Car
+Car
+Car
+Car parked!
+Car
+Car parked!
+Car
+Car
+Car
+Car
+Car parked!
+Car
+Car parked!
+Car
+Car
+Wall
+Car
+Wall
+Car
+Car
+Car
+Car
+Wall
+Car
+Car parked!
+Car
+Car
+Car
+Wall
+Car
+Car parked!
+Car parked!
+Car parked!
+Car
+Car
+Car parked!
+Car
+Car parked!
+Car
+Car parked!
+Car
+Car
+Wall
+Car parked!
+Car
+Car
+Car
+Car parked!
 Car
 Car
 Car
@@ -1028,6 +1766,7 @@ Car
 Car
 Car
 Car
+Wall
 Car
 Car
 Car
