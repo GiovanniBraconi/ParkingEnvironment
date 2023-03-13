@@ -2,7 +2,7 @@
     "name": "root",
     "metadata": {
         "timer_format_version": "0.1.0",
-        "start_time_seconds": "1678654128",
+        "start_time_seconds": "1678708770",
         "python_version": "3.7.16 (default, Jan 17 2023, 16:06:28) [MSC v.1916 64 bit (AMD64)]",
         "command_line_arguments": "C:\\Users\\thump\\anaconda3\\envs\\mlagents\\Scripts\\mlagents-learn trainer_settings.yaml --run-id=Run08 --num-envs=5 --env=Builds\\Build08 --no-graphics --base-port=5233 --resume",
         "mlagents_version": "0.29.0",
@@ -10,58 +10,58 @@
         "communication_protocol_version": "1.5.0",
         "pytorch_version": "1.13.1+cpu",
         "numpy_version": "1.21.2",
-        "end_time_seconds": "1678654134"
+        "end_time_seconds": "1678708783"
     },
-    "total": 6.5782771,
+    "total": 12.748735,
     "count": 1,
-    "self": 0.5196567000000005,
+    "self": 1.7320872999999999,
     "children": {
         "run_training.setup": {
-            "total": 0.5955085000000002,
+            "total": 0.5412612000000001,
             "count": 1,
-            "self": 0.5955085000000002
+            "self": 0.5412612000000001
         },
         "TrainerController.start_learning": {
-            "total": 5.4631118999999995,
+            "total": 10.4753865,
             "count": 1,
-            "self": 9.999999999976694e-05,
+            "self": 0.00011599999999845068,
             "children": {
                 "TrainerController._reset_env": {
-                    "total": 5.461542,
+                    "total": 10.469304000000001,
                     "count": 1,
-                    "self": 5.059547599999999,
+                    "self": 10.090651300000001,
                     "children": {
                         "demo_to_buffer": {
-                            "total": 0.4019944000000004,
+                            "total": 0.37865269999999995,
                             "count": 1,
-                            "self": 7.800000000113272e-05,
+                            "self": 8.21000000001959e-05,
                             "children": {
                                 "load_demonstration": {
-                                    "total": 0.008391199999999266,
+                                    "total": 0.00896389999999947,
                                     "count": 1,
-                                    "self": 0.008214399999999955,
+                                    "self": 0.007738500000000315,
                                     "children": {
                                         "read_file": {
-                                            "total": 0.00017679999999931084,
+                                            "total": 0.001225399999999155,
                                             "count": 1,
-                                            "self": 0.00017679999999931084
+                                            "self": 0.001225399999999155
                                         }
                                     }
                                 },
                                 "make_demo_buffer": {
-                                    "total": 0.3935252,
+                                    "total": 0.3696067000000003,
                                     "count": 1,
-                                    "self": 0.06842239999997268,
+                                    "self": 0.06452770000001173,
                                     "children": {
                                         "steps_from_proto": {
-                                            "total": 0.32510280000002734,
+                                            "total": 0.30507899999998855,
                                             "count": 1606,
-                                            "self": 0.1733894000000653,
+                                            "self": 0.16284409999990146,
                                             "children": {
                                                 "_process_rank_one_or_two_observation": {
-                                                    "total": 0.15171339999996203,
+                                                    "total": 0.1422349000000871,
                                                     "count": 6424,
-                                                    "self": 0.15171339999996203
+                                                    "self": 0.1422349000000871
                                                 }
                                             }
                                         }
@@ -72,14 +72,14 @@
                     }
                 },
                 "TrainerController._save_models": {
-                    "total": 0.001469900000000024,
+                    "total": 0.005966500000001318,
                     "count": 1,
-                    "self": 0.00026649999999861507,
+                    "self": 0.0002990000000018256,
                     "children": {
                         "RLTrainer._checkpoint": {
-                            "total": 0.001203400000001409,
+                            "total": 0.005667499999999492,
                             "count": 1,
-                            "self": 0.001203400000001409
+                            "self": 0.005667499999999492
                         }
                     }
                 }

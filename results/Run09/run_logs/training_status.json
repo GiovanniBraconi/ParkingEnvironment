@@ -1,0 +1,110 @@
+{
+    "CarBehaviour": {
+        "checkpoints": [
+            {
+                "steps": 999973,
+                "file_path": "results\\Run09\\CarBehaviour\\CarBehaviour-999973.onnx",
+                "reward": 510.78704833984375,
+                "creation_time": 1678708452.803937,
+                "auxillary_file_paths": [
+                    "results\\Run09\\CarBehaviour\\CarBehaviour-999973.pt"
+                ]
+            },
+            {
+                "steps": 1999996,
+                "file_path": "results\\Run09\\CarBehaviour\\CarBehaviour-1999996.onnx",
+                "reward": 974.1886833190918,
+                "creation_time": 1678709582.4572408,
+                "auxillary_file_paths": [
+                    "results\\Run09\\CarBehaviour\\CarBehaviour-1999996.pt"
+                ]
+            },
+            {
+                "steps": 2999914,
+                "file_path": "results\\Run09\\CarBehaviour\\CarBehaviour-2999914.onnx",
+                "reward": 2361.8095151839716,
+                "creation_time": 1678710746.465145,
+                "auxillary_file_paths": [
+                    "results\\Run09\\CarBehaviour\\CarBehaviour-2999914.pt"
+                ]
+            },
+            {
+                "steps": 3999992,
+                "file_path": "results\\Run09\\CarBehaviour\\CarBehaviour-3999992.onnx",
+                "reward": 2397.5772857666016,
+                "creation_time": 1678711956.3849998,
+                "auxillary_file_paths": [
+                    "results\\Run09\\CarBehaviour\\CarBehaviour-3999992.pt"
+                ]
+            },
+            {
+                "steps": 4999969,
+                "file_path": "results\\Run09\\CarBehaviour\\CarBehaviour-4999969.onnx",
+                "reward": 2358.27802734375,
+                "creation_time": 1678713176.2573695,
+                "auxillary_file_paths": [
+                    "results\\Run09\\CarBehaviour\\CarBehaviour-4999969.pt"
+                ]
+            },
+            {
+                "steps": 5999910,
+                "file_path": "results\\Run09\\CarBehaviour\\CarBehaviour-5999910.onnx",
+                "reward": 2381.0375011355377,
+                "creation_time": 1678714438.1212258,
+                "auxillary_file_paths": [
+                    "results\\Run09\\CarBehaviour\\CarBehaviour-5999910.pt"
+                ]
+            },
+            {
+                "steps": 6999976,
+                "file_path": "results\\Run09\\CarBehaviour\\CarBehaviour-6999976.onnx",
+                "reward": 2378.2835023941534,
+                "creation_time": 1678715646.5575058,
+                "auxillary_file_paths": [
+                    "results\\Run09\\CarBehaviour\\CarBehaviour-6999976.pt"
+                ]
+            },
+            {
+                "steps": 7999883,
+                "file_path": "results\\Run09\\CarBehaviour\\CarBehaviour-7999883.onnx",
+                "reward": 2390.928323679957,
+                "creation_time": 1678716873.316839,
+                "auxillary_file_paths": [
+                    "results\\Run09\\CarBehaviour\\CarBehaviour-7999883.pt"
+                ]
+            },
+            {
+                "steps": 8999934,
+                "file_path": "results\\Run09\\CarBehaviour\\CarBehaviour-8999934.onnx",
+                "reward": 2391.6800130208335,
+                "creation_time": 1678718077.3168395,
+                "auxillary_file_paths": [
+                    "results\\Run09\\CarBehaviour\\CarBehaviour-8999934.pt"
+                ]
+            },
+            {
+                "steps": 9090099,
+                "file_path": "results\\Run09\\CarBehaviour\\CarBehaviour-9090099.onnx",
+                "reward": 2387.375986328125,
+                "creation_time": 1678718246.8158178,
+                "auxillary_file_paths": [
+                    "results\\Run09\\CarBehaviour\\CarBehaviour-9090099.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 9090099,
+            "file_path": "results\\Run09\\CarBehaviour.onnx",
+            "reward": 2387.375986328125,
+            "creation_time": 1678718246.8158178,
+            "auxillary_file_paths": [
+                "results\\Run09\\CarBehaviour\\CarBehaviour-9090099.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.29.0",
+        "torch_version": "1.13.1+cpu"
+    }
+}
