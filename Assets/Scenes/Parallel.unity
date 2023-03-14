@@ -7606,7 +7606,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2395270261977727232, guid: d9923927e1c603c47a1d82993ff8f129, type: 3}
       propertyPath: enableLogging
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2395270261977727232, guid: d9923927e1c603c47a1d82993ff8f129, type: 3}
       propertyPath: cameraGrayScale
@@ -18615,7 +18615,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Record: 1
   NumStepsToRecord: 0
-  DemonstrationName: ParallelDemo
+  DemonstrationName: ParallelStacked
   DemonstrationDirectory: Demos
 --- !u!114 &1259234141 stripped
 MonoBehaviour:

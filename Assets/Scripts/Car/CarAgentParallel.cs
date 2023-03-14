@@ -1,14 +1,13 @@
-
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 //using Debug = UnityEngine.Debug;
-
 using Unity.MLAgents;
 using Unity.MLAgents.Sensors;
 using Unity.MLAgents.Actuators;
 
-namespace UnityStandardAssets.Vehicles.Car{
+namespace UnityStandardAssets.Vehicles.Car
+{
     public class CarAgentParallel : Agent
     {
         public float spawnRadius = 2f;
@@ -38,27 +37,31 @@ namespace UnityStandardAssets.Vehicles.Car{
 
         private Vector3 lastPosition;
 
-        void FixedUpdate(){
+        void FixedUpdate()
+        {
             // Get desicion from python by requesting the next action
             RequestDecision();
             // If agent get's too par from it's target, stop the episode and reset the agent
-            if(Mathf.Abs(transform.position.x - target.transform.position.x) > envRadiusX || Mathf.Abs(transform.position.z - target.transform.position.z) > envRadiusZ){
+            if (Mathf.Abs(transform.position.x - target.transform.position.x) > envRadiusX ||
+                Mathf.Abs(transform.position.z - target.transform.position.z) > envRadiusZ)
+            {
                 AddReward(-100f);
                 EndEpisode();
             }
-
         }
 
-        private float CalculateReward(){
-            
+        private float CalculateReward()
+        {
             // Compare the difference of the previous distance to target to the current one
             // If the agent got closer, reward it. Else penalize it.
             float reward = 0f;
 
             float totDirectionChangeReward = 0f;
             float totAngleChangeReward = 0f;
+            float totDistanceReward = 0f;
 
-            if(lastPosition != Vector3.zero){
+            if (lastPosition != Vector3.zero)
+            {
                 float distanceToTargetX = Mathf.Abs(transform.position.x - target.transform.position.x);
                 float distanceToTargetZ = Mathf.Abs(transform.position.z - target.transform.position.z);
 
@@ -70,14 +73,21 @@ namespace UnityStandardAssets.Vehicles.Car{
 
                 totDirectionChangeReward = (directionChangeX + directionChangeZ) * 10f;
                 totDirectionChangeReward = Mathf.Clamp(totDirectionChangeReward, -1f, 0.75f);
-                reward += totDirectionChangeReward;
-                //Debug.Log("Direction change rewardX: " + directionChangeX + " rewardZ: " + directionChangeZ + " tot: " + totDirectionChangeReward);
+
+                float distanceRewardX = (1f - distanceToTargetX / envRadiusX);
+                float distanceRewardZ = (1f - distanceToTargetZ / envRadiusZ);
+
+                totDistanceReward = (distanceRewardX + distanceRewardZ) / 20f;
+
+                reward += totDirectionChangeReward + totDistanceReward;
+                Debug.Log("Direction change rewardX: " + directionChangeX + " rewardZ: " + directionChangeZ + " tot: " + totDirectionChangeReward);
             }
 
-            if(inTarget){
+            if (inTarget)
+            {
                 float angleToTarget = Vector3.Angle(transform.forward, target.transform.forward);
                 angleToTarget = Mathf.Clamp(angleToTarget, 0f, 45f);
-                float angleReward = (-(1f/45f) * angleToTarget) + 1f;
+                float angleReward = (-(1f / 45f) * angleToTarget) + 1f;
                 //Debug.Log("Angle Reward: " + angleReward);
 
                 totAngleChangeReward = angleReward + 1f;
@@ -89,35 +99,39 @@ namespace UnityStandardAssets.Vehicles.Car{
 
                 // Check if car was able to park and reward it accordingly
                 //Debug.Log("Distance to target: " + distanceToTarget + "Angle to target: " + angleToTarget + "Speed: " + carController.CurrentSpeed);
-                if(angleToTarget < 5f && distanceToTarget < 1f && carController.CurrentSpeed < 3f){
+                if (angleToTarget < 5f && distanceToTarget < 1f && carController.CurrentSpeed < 3f)
+                {
                     Debug.Log("Car parked!");
                     reward += 100f;
                     EndEpisode();
                 }
-
-            }else{
+            }
+            else
+            {
                 Vector3 targetToCarVector = transform.position - target.transform.position;
                 float targetToCarAngle = Vector3.Angle(targetToCarVector, transform.forward);
                 targetToCarAngle = Mathf.Clamp(targetToCarAngle, 0f, 90f);
-                float angleToCarReward = (-(1f/180f) * targetToCarAngle) + 1f;
-                //Debug.Log("Angle to car Reward: " + angleToCarReward);
+                float angleToCarReward = (-(1f / 180f) * targetToCarAngle) + 1f;
+                Debug.Log("Angle to car Reward: " + angleToCarReward);
                 totAngleChangeReward = angleToCarReward;
 
                 reward += totAngleChangeReward;
             }
 
-            //Debug.Log("total direction change reward: " + totDirectionChangeReward + " total angle change reward: " + totAngleChangeReward);
+            Debug.Log("total direction change reward: " + totDirectionChangeReward + " total angle change reward: " + totAngleChangeReward);
             lastPosition = transform.position;
-            return reward;            
+            return reward;
         }
 
-        private void AddCameras(){
+        private void AddCameras()
+        {
             // Add car's cameras to the agent
-            foreach(Camera c in carCameras){
+            foreach (Camera c in carCameras)
+            {
                 // First fetch the camera's gameobject and it's name
                 GameObject cameraGameObject = c.gameObject;
                 string cameraName = cameraGameObject.name;
-            
+
                 // Add cameraSensor to gameObject
                 CameraSensorComponent cameraSensorComponent = this.gameObject.AddComponent<CameraSensorComponent>();
                 cameraSensorComponent.Camera = c;
@@ -131,9 +145,10 @@ namespace UnityStandardAssets.Vehicles.Car{
             }
         }
 
-        private void Reset(){
+        private void Reset()
+        {
             // Spawn randomly in defined range
-            
+
             float spawnX = Random.Range(startPosition.x - spawnRadius, startPosition.x + spawnRadius);
             float spawnZ = Random.Range(startPosition.z - spawnRadius, startPosition.z + spawnRadius);
             //Debug.Log("Spawning at: " + spawnX + " " + spawnZ);
@@ -147,14 +162,15 @@ namespace UnityStandardAssets.Vehicles.Car{
             steps = 0;
         }
 
-        public override void Initialize(){
+        public override void Initialize()
+        {
             carController = GetComponent<CarController>();
             rb = GetComponent<Rigidbody>();
             defaultParameters = Academy.Instance.EnvironmentParameters;
-            
+
             startPosition = transform.position;
             startRotation = transform.rotation;
-            
+
             // Used for calculating reward
             lastPosition = startPosition;
 
@@ -162,15 +178,18 @@ namespace UnityStandardAssets.Vehicles.Car{
             //AddCameras();
         }
 
-        public override void OnEpisodeBegin(){
+        public override void OnEpisodeBegin()
+        {
             Reset();
         }
 
-        public override void CollectObservations(VectorSensor sensor){
+        public override void CollectObservations(VectorSensor sensor)
+        {
             sensor.AddObservation(carController.CurrentSpeed);
         }
 
-        public override void OnActionReceived(ActionBuffers actions){
+        public override void OnActionReceived(ActionBuffers actions)
+        {
             float steering = actions.ContinuousActions[0];
             float accel = actions.ContinuousActions[1];
             float reverse = actions.ContinuousActions[2];
@@ -188,9 +207,10 @@ namespace UnityStandardAssets.Vehicles.Car{
             float reward = CalculateReward();
             AddReward(reward);
 
-            if(enableLogging){
+            if (enableLogging)
+            {
                 Debug.Log("*OnActionReceived * " + "Accel: " + accel + " Steering: " + steering);
-            } 
+            }
         }
 
         public override void Heuristic(in ActionBuffers actionsOut)
@@ -198,8 +218,8 @@ namespace UnityStandardAssets.Vehicles.Car{
             ActionSegment<float> continuousActionsOut = actionsOut.ContinuousActions;
 
             float steering = Input.GetAxis("Horizontal"); //-1 to 1
-            float accel = Input.GetAxis("Accelerate");  //0 to 1
-            float reverse = Input.GetAxis("Reverse");   //0 to 1
+            float accel = Input.GetAxis("Accelerate"); //0 to 1
+            float reverse = Input.GetAxis("Reverse"); //0 to 1
 
             // Input from network is between -1 to 1, map values accordingly
             accel = accel * 2 - 1;
@@ -213,7 +233,8 @@ namespace UnityStandardAssets.Vehicles.Car{
 
         void OnTriggerEnter(Collider other)
         {
-            if(other.gameObject.tag == "Finish"){
+            if (other.gameObject.tag == "Finish")
+            {
                 inTarget = true;
                 //Debug.Log("In target");
             }
@@ -221,7 +242,8 @@ namespace UnityStandardAssets.Vehicles.Car{
 
         void OnTriggerExit(Collider other)
         {
-            if(other.gameObject.tag == "Finish"){
+            if (other.gameObject.tag == "Finish")
+            {
                 inTarget = false;
                 //Debug.Log("Out target");
             }
@@ -243,19 +265,13 @@ namespace UnityStandardAssets.Vehicles.Car{
             {
                 AddReward(-2f);
             }
-            else if(collision.gameObject.tag == "Car")
+            else if (collision.gameObject.tag == "Car")
             {
-                
-                float reward = -carController.CurrentSpeed * 10f - 5f;
-                //Debug.Log("Collision with car" + reward);
+                float reward = -Mathf.Abs(carController.CurrentSpeed) * 10f - 5f;
+                Debug.Log("Collision with car" + reward);
                 AddReward(reward);
                 //EndEpisode();
             }
         }
     }
 }
-
-
-
-
-
