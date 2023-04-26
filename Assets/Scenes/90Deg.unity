@@ -3933,6 +3933,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CarAgent
       objectReference: {fileID: 0}
+    - target: {fileID: 2573131914688208590, guid: cd21f03e90f506a4da9a98f1e4df287a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.28
+      objectReference: {fileID: 0}
     - target: {fileID: 6017787277201631534, guid: cd21f03e90f506a4da9a98f1e4df287a, type: 3}
       propertyPath: m_RootOrder
       value: 2
@@ -3985,5 +3989,9 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8268270515027760545, guid: cd21f03e90f506a4da9a98f1e4df287a, type: 3}
+      propertyPath: m_Model
+      value: 
+      objectReference: {fileID: 5022602860645237092, guid: b2935dc976525e94680277708aed73dc, type: 3}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: cd21f03e90f506a4da9a98f1e4df287a, type: 3}
