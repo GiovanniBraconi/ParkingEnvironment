@@ -110,7 +110,7 @@ namespace UnityStandardAssets.Vehicles.Car
             _currentSpeed = m_Rigidbody.velocity.magnitude * 2.23693629f;
 
             // Take a larger value to allow a deadzone
-            // Sometimes values don't perfectly match probably because of rounding errors or floating point percision
+            // Sometimes values don't perfectly match probably because of rounding errors or floating point precision
             if (angle > 45)
             {
                 _currentSpeed *= -1;

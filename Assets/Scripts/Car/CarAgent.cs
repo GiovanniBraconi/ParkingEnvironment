@@ -294,20 +294,6 @@ namespace UnityStandardAssets.Vehicles.Car
             return str;
         }
 
-        // Same function but method overloaded for different types
-        private string ArrayToString(int[] array)
-        {
-            string str = "[";
-
-            for (int i = 0; i < array.Length; i++)
-            {
-                str += array[i] + "  ";
-            }
-
-            str += "]";
-
-            return str;
-        }
 
         private void PositionCar(float offsetX)
         {
