@@ -141,9 +141,9 @@ namespace UnityStandardAssets.Vehicles.Car
             m_WheelColliders[0].steerAngle = m_SteerAngle;
             m_WheelColliders[1].steerAngle = m_SteerAngle;
 
-            SteerHelper();
+            ApplySteeringAssistance();
             ApplyDrive(accel, footbrake);
-            CapSpeed();
+            LimitSpeed();
 
             //Set the handbrake.
             //Assuming that wheels 2 and 3 are the rear wheels.
@@ -155,11 +155,11 @@ namespace UnityStandardAssets.Vehicles.Car
             }
 
 
-            CalculateRevs();
-            GearChanging();
+            CalculateEngineRevolutions();
+            ChangeGear();
         }
 
-        private void SteerHelper()
+        private void ApplySteeringAssistance()
         {
             for (int i = 0; i < 4; i++)
             {
@@ -243,7 +243,7 @@ namespace UnityStandardAssets.Vehicles.Car
             }
         }
 
-        private void CapSpeed()
+        private void LimitSpeed()
         {
             float speed = m_Rigidbody.velocity.magnitude;
             switch (m_SpeedType)
@@ -264,7 +264,7 @@ namespace UnityStandardAssets.Vehicles.Car
         }
 
 
-        private void CalculateRevs()
+        private void CalculateEngineRevolutions()
         {
             // calculate engine revs (for display / sound)
             // (this is done in retrospect - revs are not used in force/power calculations)
@@ -299,7 +299,7 @@ namespace UnityStandardAssets.Vehicles.Car
         }
 
 
-        private void GearChanging()
+        private void ChangeGear()
         {
             float f = Mathf.Abs(CurrentSpeed / MaxSpeed);
             float upgearlimit = (1 / (float) NoOfGears) * (m_GearNum + 1);
@@ -316,4 +316,4 @@ namespace UnityStandardAssets.Vehicles.Car
             }
         }
     }
-}
+ }
