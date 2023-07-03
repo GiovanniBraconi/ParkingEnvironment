@@ -20,15 +20,6 @@ behaviors:
       extrinsic:
         gamma: 0.95
         strength: 0.99
-      gail:
-        strength: 0.3
-        demo_path: Demos/ParallelStacked.demo
-        use_actions: false
-
-    behavioral_cloning: 
-      demo_path: Demos/ParallelStacked.demo
-      steps: 750000
-      strength: 0.4
 
     keep_checkpoints: 15
     checkpoint_interval: 1000000
