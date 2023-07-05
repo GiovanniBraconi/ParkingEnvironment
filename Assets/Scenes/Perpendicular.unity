@@ -3939,7 +3939,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2573131914688208590, guid: cd21f03e90f506a4da9a98f1e4df287a, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -5.91
+      value: -1.32
       objectReference: {fileID: 0}
     - target: {fileID: 6017787277201631534, guid: cd21f03e90f506a4da9a98f1e4df287a, type: 3}
       propertyPath: m_RootOrder
@@ -4003,19 +4003,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6017787278588639168, guid: cd21f03e90f506a4da9a98f1e4df287a, type: 3}
       propertyPath: m_SphereCastRadius
-      value: 0.3
+      value: 0.31
       objectReference: {fileID: 0}
     - target: {fileID: 6017787278588639168, guid: cd21f03e90f506a4da9a98f1e4df287a, type: 3}
       propertyPath: m_EndVerticalOffset
-      value: 0.5
+      value: 0.4
       objectReference: {fileID: 0}
     - target: {fileID: 6017787278588639168, guid: cd21f03e90f506a4da9a98f1e4df287a, type: 3}
       propertyPath: m_StartVerticalOffset
-      value: 0.5
+      value: 0.4
       objectReference: {fileID: 0}
     - target: {fileID: 8268270515027760545, guid: cd21f03e90f506a4da9a98f1e4df287a, type: 3}
       propertyPath: m_Model
       value: 
-      objectReference: {fileID: 5022602860645237092, guid: ef1670e831b7e964ca9ff0a3cd7387ec, type: 3}
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: cd21f03e90f506a4da9a98f1e4df287a, type: 3}
