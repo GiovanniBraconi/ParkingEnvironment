@@ -21,6 +21,7 @@ behaviors:
         gamma: 0.95
         strength: 0.99
 
+
     keep_checkpoints: 15
     checkpoint_interval: 1000000
     time_horizon: 264
@@ -53,7 +54,7 @@ behaviors:
         demo_path: Demos/90dgRev3s.demo
         use_actions: false
 
-    behavioral_cloning: 
+    behavioral_cloning:
       demo_path: Demos/90dgRev3s.demo
       steps: 300000
       strength: 0.3

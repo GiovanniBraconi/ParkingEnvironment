@@ -1,0 +1,49 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1688593399",
+        "python_version": "3.7.16 (default, Jan 17 2023, 16:06:28) [MSC v.1916 64 bit (AMD64)]",
+        "command_line_arguments": "C:\\Users\\thump\\anaconda3\\envs\\mlagents\\Scripts\\mlagents-learn trainer_settings.yaml --run-id=Run20 --num-envs=5 --env=Builds\\Build19 --no-graphics --base-port=5233 --resume",
+        "mlagents_version": "0.29.0",
+        "mlagents_envs_version": "0.29.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "1.13.1+cpu",
+        "numpy_version": "1.21.2",
+        "end_time_seconds": "1688593410"
+    },
+    "total": 10.7585452,
+    "count": 1,
+    "self": 0.9820499000000016,
+    "children": {
+        "run_training.setup": {
+            "total": 0.5519823000000001,
+            "count": 1,
+            "self": 0.5519823000000001
+        },
+        "TrainerController.start_learning": {
+            "total": 9.224512999999998,
+            "count": 1,
+            "self": 0.00012049999999774741,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 9.1080377,
+                    "count": 1,
+                    "self": 9.1080377
+                },
+                "TrainerController._save_models": {
+                    "total": 0.11635479999999987,
+                    "count": 1,
+                    "self": 0.00890150000000034,
+                    "children": {
+                        "RLTrainer._checkpoint": {
+                            "total": 0.10745329999999953,
+                            "count": 1,
+                            "self": 0.10745329999999953
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

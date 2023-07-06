@@ -52,7 +52,7 @@ namespace UnityStandardAssets.Vehicles.Car
 
         private float CalculateReward()
         {
-            /// Compare the difference of the previous distance to target to the current one
+            // Compare the difference of the previous distance to target to the current one
             // If the agent got closer, reward it. Else penalize it.
             float reward = 0f;
 

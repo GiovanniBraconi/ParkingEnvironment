@@ -1,0 +1,1289 @@
+Mono path[0] = 'C:/Users/thump/desktop/AIParking/Parking Environment/Builds/Build19/Parking Environment_Data/Managed'
+Mono config path = 'C:/Users/thump/desktop/AIParking/Parking Environment/Builds/Build19/MonoBleedingEdge/etc'
+Initialize engine version: 2020.3.19f1 (68f137dc9bbe)
+[Subsystems] Discovering subsystems at path C:/Users/thump/desktop/AIParking/Parking Environment/Builds/Build19/Parking Environment_Data/UnitySubsystems
+Forcing GfxDevice: Null
+GfxDevice: creating device client; threaded=0
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+Begin MonoManager ReloadAssembly
+- Completed reload, in  4.545 seconds
+ERROR: Shader Sprites/Default shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+Microsoft Media Foundation video decoding to texture disabled: graphics device is Null, only Direct3D 11 and Direct3D 12 (only on desktop) are supported for hardware-accelerated video decoding.
+ERROR: Shader Sprites/Mask shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+ERROR: Shader Legacy Shaders/VertexLit shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+WARNING: Shader Unsupported: 'Standard' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+ERROR: Shader Standard shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+WARNING: Shader Unsupported: 'Standard' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+UnloadTime: 0.794500 ms
+Fallback handler could not load library C:/Users/thump/desktop/AIParking/Parking Environment/Builds/Build19/Parking Environment_Data/Mono/libcoreclr.so
+Fallback handler could not load library C:/Users/thump/desktop/AIParking/Parking Environment/Builds/Build19/Parking Environment_Data/Mono/libcoreclr.so.dll
+Fallback handler could not load library C:/Users/thump/desktop/AIParking/Parking Environment/Builds/Build19/Parking Environment_Data/Mono/libcoreclr.so
+Fallback handler could not load library C:/Users/thump/desktop/AIParking/Parking Environment/Builds/Build19/Parking Environment_Data/Mono/libdl.so
+Fallback handler could not load library C:/Users/thump/desktop/AIParking/Parking Environment/Builds/Build19/Parking Environment_Data/Mono/libdl.so.dll
+Fallback handler could not load library C:/Users/thump/desktop/AIParking/Parking Environment/Builds/Build19/Parking Environment_Data/Mono/libdl.so
+Fallback handler could not load library C:/Users/thump/desktop/AIParking/Parking Environment/Builds/Build19/Parking Environment_Data/Mono/libSystem.dylib
+Fallback handler could not load library C:/Users/thump/desktop/AIParking/Parking Environment/Builds/Build19/Parking Environment_Data/Mono/libSystem.dylib.dll
+Fallback handler could not load library C:/Users/thump/desktop/AIParking/Parking Environment/Builds/Build19/Parking Environment_Data/Mono/libSystem.dylib
+Fallback handler could not load library C:/Users/thump/desktop/AIParking/Parking Environment/Builds/Build19/Parking Environment_Data/Mono/libcoreclr.so
+Fallback handler could not load library C:/Users/thump/desktop/AIParking/Parking Environment/Builds/Build19/Parking Environment_Data/Mono/libcoreclr.so.dll
+Fallback handler could not load library C:/Users/thump/desktop/AIParking/Parking Environment/Builds/Build19/Parking Environment_Data/Mono/libcoreclr.so
+Fallback handler could not load library C:/Users/thump/desktop/AIParking/Parking Environment/Builds/Build19/Parking Environment_Data/Mono/libdl.so
+Fallback handler could not load library C:/Users/thump/desktop/AIParking/Parking Environment/Builds/Build19/Parking Environment_Data/Mono/libdl.so.dll
+Fallback handler could not load library C:/Users/thump/desktop/AIParking/Parking Environment/Builds/Build19/Parking Environment_Data/Mono/libdl.so
+Fallback handler could not load library C:/Users/thump/desktop/AIParking/Parking Environment/Builds/Build19/Parking Environment_Data/Mono/libSystem.dylib
+Fallback handler could not load library C:/Users/thump/desktop/AIParking/Parking Environment/Builds/Build19/Parking Environment_Data/Mono/libSystem.dylib.dll
+Fallback handler could not load library C:/Users/thump/desktop/AIParking/Parking Environment/Builds/Build19/Parking Environment_Data/Mono/libSystem.dylib
+failed to get 100ns ticks
+Direction change rewardX: 0 rewardZ: 0.04698181 tot: 0.4698181
+Angle to car Reward: 0.8579209
+total direction change reward: 0.4698181 total angle change reward: 0.8579209
+Direction change rewardX: 0 rewardZ: -0.2074432 tot: -1
+Angle to car Reward: 0.863198
+total direction change reward: -1 total angle change reward: 0.863198
+Direction change rewardX: 0 rewardZ: 0.074646 tot: 0.74646
+Angle to car Reward: 0.857325
+total direction change reward: 0.74646 total angle change reward: 0.857325
+Direction change rewardX: 0 rewardZ: -0.2936859 tot: -1
+Angle to car Reward: 0.8649034
+total direction change reward: -1 total angle change reward: 0.8649034
+Direction change rewardX: 0 rewardZ: -0.2526703 tot: -1
+Angle to car Reward: 0.8640974
+total direction change reward: -1 total angle change reward: 0.8640974
+Direction change rewardX: 0 rewardZ: -0.1366425 tot: -1
+Angle to car Reward: 0.8617669
+total direction change reward: -1 total angle change reward: 0.8617669
+Direction change rewardX: 0 rewardZ: 0.3076019 tot: 0.75
+Angle to car Reward: 0.8521088
+total direction change reward: 0.75 total angle change reward: 0.8521088
+Direction change rewardX: 0 rewardZ: 0.02249146 tot: 0.2249146
+Angle to car Reward: 0.8584452
+total direction change reward: 0.2249146 total angle change reward: 0.8584452
+Direction change rewardX: 0 rewardZ: 0.4012604 tot: 0.75
+Angle to car Reward: 0.8499114
+total direction change reward: 0.75 total angle change reward: 0.8499114
+Direction change rewardX: 0 rewardZ: -0.2749481 tot: -1
+Angle to car Reward: 0.8645368
+total direction change reward: -1 total angle change reward: 0.8645368
+Direction change rewardX: 0 rewardZ: 0.3637085 tot: 0.75
+Angle to car Reward: 0.8507993
+total direction change reward: 0.75 total angle change reward: 0.8507993
+Direction change rewardX: 0 rewardZ: -0.1972046 tot: -1
+Angle to car Reward: 0.8629923
+total direction change reward: -1 total angle change reward: 0.8629923
+Direction change rewardX: 0 rewardZ: 0.1454163 tot: 0.75
+Angle to car Reward: 0.8557763
+total direction change reward: 0.75 total angle change reward: 0.8557763
+Direction change rewardX: 0 rewardZ: 0.2527313 tot: 0.75
+Angle to car Reward: 0.8533693
+total direction change reward: 0.75 total angle change reward: 0.8533693
+*OnActionReceived * Accel: 0 Steering: 0
+Direction change rewardX: 0 rewardZ: -0.4919281 tot: -1
+Angle to car Reward: 0.8686774
+total direction change reward: -1 total angle change reward: 0.8686774
+Direction change rewardX: 0 rewardZ: 0.1228027 tot: 0.75
+Angle to car Reward: 0.8562744
+total direction change reward: 0.75 total angle change reward: 0.8562744
+Direction change rewardX: 0 rewardZ: 0.199234 tot: 0.75
+Angle to car Reward: 0.8545789
+total direction change reward: 0.75 total angle change reward: 0.8545789
+Direction change rewardX: 0 rewardZ: -0.3030701 tot: -1
+Angle to car Reward: 0.8650868
+total direction change reward: -1 total angle change reward: 0.8650868
+Direction change rewardX: 0 rewardZ: -0.4444885 tot: -1
+Angle to car Reward: 0.8677924
+total direction change reward: -1 total angle change reward: 0.8677924
+Direction change rewardX: 0 rewardZ: 0.1350403 tot: 0.75
+Angle to car Reward: 0.8560059
+total direction change reward: 0.75 total angle change reward: 0.8560059
+Direction change rewardX: 0 rewardZ: 0.414856 tot: 0.75
+Angle to car Reward: 0.8495873
+total direction change reward: 0.75 total angle change reward: 0.8495873
+Direction change rewardX: 0 rewardZ: -0.2550964 tot: -1
+Angle to car Reward: 0.8641456
+total direction change reward: -1 total angle change reward: 0.8641456
+Direction change rewardX: 0 rewardZ: -0.3800354 tot: -1
+Angle to car Reward: 0.8665721
+total direction change reward: -1 total angle change reward: 0.8665721
+Direction change rewardX: 0 rewardZ: -0.4836426 tot: -1
+Angle to car Reward: 0.8685235
+total direction change reward: -1 total angle change reward: 0.8685235
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8579136
+total direction change reward: 0 total angle change reward: 0.8579136
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8631915
+total direction change reward: 0 total angle change reward: 0.8631915
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8573174
+total direction change reward: 0 total angle change reward: 0.8573174
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8648973
+total direction change reward: 0 total angle change reward: 0.8648973
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.864091
+total direction change reward: 0 total angle change reward: 0.864091
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8617602
+total direction change reward: 0 total angle change reward: 0.8617602
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8521004
+total direction change reward: 0 total angle change reward: 0.8521004
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.858438
+total direction change reward: 0 total angle change reward: 0.858438
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8499027
+total direction change reward: 0 total angle change reward: 0.8499027
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8645306
+total direction change reward: 0 total angle change reward: 0.8645306
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8507908
+total direction change reward: 0 total angle change reward: 0.8507908
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8629858
+total direction change reward: 0 total angle change reward: 0.8629858
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8557686
+total direction change reward: 0 total angle change reward: 0.8557686
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8533612
+total direction change reward: 0 total angle change reward: 0.8533612
+*OnActionReceived * Accel: 0 Steering: 0
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.868672
+total direction change reward: 0 total angle change reward: 0.868672
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8562667
+total direction change reward: 0 total angle change reward: 0.8562667
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8545709
+total direction change reward: 0 total angle change reward: 0.8545709
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8650807
+total direction change reward: 0 total angle change reward: 0.8650807
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8677867
+total direction change reward: 0 total angle change reward: 0.8677867
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8559982
+total direction change reward: 0 total angle change reward: 0.8559982
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8495786
+total direction change reward: 0 total angle change reward: 0.8495786
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8641393
+total direction change reward: 0 total angle change reward: 0.8641393
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8665663
+total direction change reward: 0 total angle change reward: 0.8665663
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8685181
+total direction change reward: 0 total angle change reward: 0.8685181
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8578949
+total direction change reward: 0 total angle change reward: 0.8578949
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8631741
+total direction change reward: 0 total angle change reward: 0.8631741
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8572987
+total direction change reward: 0 total angle change reward: 0.8572987
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8648803
+total direction change reward: 0 total angle change reward: 0.8648803
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8640739
+total direction change reward: 0 total angle change reward: 0.8640739
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8617424
+total direction change reward: 0 total angle change reward: 0.8617424
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8520804
+total direction change reward: 0 total angle change reward: 0.8520804
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8584194
+total direction change reward: 0 total angle change reward: 0.8584194
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8498822
+total direction change reward: 0 total angle change reward: 0.8498822
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8645135
+total direction change reward: 0 total angle change reward: 0.8645135
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8507705
+total direction change reward: 0 total angle change reward: 0.8507705
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8629683
+total direction change reward: 0 total angle change reward: 0.8629683
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8557494
+total direction change reward: 0 total angle change reward: 0.8557494
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8533415
+total direction change reward: 0 total angle change reward: 0.8533415
+*OnActionReceived * Accel: 0 Steering: 0
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8686559
+total direction change reward: 0 total angle change reward: 0.8686559
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8562477
+total direction change reward: 0 total angle change reward: 0.8562477
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8545516
+total direction change reward: 0 total angle change reward: 0.8545516
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8650638
+total direction change reward: 0 total angle change reward: 0.8650638
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8677705
+total direction change reward: 0 total angle change reward: 0.8677705
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8559791
+total direction change reward: 0 total angle change reward: 0.8559791
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8495581
+total direction change reward: 0 total angle change reward: 0.8495581
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8641222
+total direction change reward: 0 total angle change reward: 0.8641222
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8665497
+total direction change reward: 0 total angle change reward: 0.8665497
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.868502
+total direction change reward: 0 total angle change reward: 0.868502
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8578653
+total direction change reward: 0 total angle change reward: 0.8578653
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8631459
+total direction change reward: 0 total angle change reward: 0.8631459
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8572689
+total direction change reward: 0 total angle change reward: 0.8572689
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8648526
+total direction change reward: 0 total angle change reward: 0.8648526
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.864046
+total direction change reward: 0 total angle change reward: 0.864046
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8617139
+total direction change reward: 0 total angle change reward: 0.8617139
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8520493
+total direction change reward: 0 total angle change reward: 0.8520493
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.85839
+total direction change reward: 0 total angle change reward: 0.85839
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8498506
+total direction change reward: 0 total angle change reward: 0.8498506
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8644857
+total direction change reward: 0 total angle change reward: 0.8644857
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8507391
+total direction change reward: 0 total angle change reward: 0.8507391
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8629401
+total direction change reward: 0 total angle change reward: 0.8629401
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8557193
+total direction change reward: 0 total angle change reward: 0.8557193
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8533107
+total direction change reward: 0 total angle change reward: 0.8533107
+*OnActionReceived * Accel: 0 Steering: 0
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8686294
+total direction change reward: 0 total angle change reward: 0.8686294
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8562176
+total direction change reward: 0 total angle change reward: 0.8562176
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.854521
+total direction change reward: 0 total angle change reward: 0.854521
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8650361
+total direction change reward: 0 total angle change reward: 0.8650361
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8677437
+total direction change reward: 0 total angle change reward: 0.8677437
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.855949
+total direction change reward: 0 total angle change reward: 0.855949
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8495263
+total direction change reward: 0 total angle change reward: 0.8495263
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8640943
+total direction change reward: 0 total angle change reward: 0.8640943
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8665226
+total direction change reward: 0 total angle change reward: 0.8665226
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8684754
+total direction change reward: 0 total angle change reward: 0.8684754
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8578261
+total direction change reward: 0 total angle change reward: 0.8578261
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8631083
+total direction change reward: 0 total angle change reward: 0.8631083
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8572294
+total direction change reward: 0 total angle change reward: 0.8572294
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8648155
+total direction change reward: 0 total angle change reward: 0.8648155
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8640086
+total direction change reward: 0 total angle change reward: 0.8640086
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8616757
+total direction change reward: 0 total angle change reward: 0.8616757
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8520083
+total direction change reward: 0 total angle change reward: 0.8520083
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8583509
+total direction change reward: 0 total angle change reward: 0.8583509
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8498091
+total direction change reward: 0 total angle change reward: 0.8498091
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8644485
+total direction change reward: 0 total angle change reward: 0.8644485
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8506978
+total direction change reward: 0 total angle change reward: 0.8506978
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8629023
+total direction change reward: 0 total angle change reward: 0.8629023
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8556794
+total direction change reward: 0 total angle change reward: 0.8556794
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8532701
+total direction change reward: 0 total angle change reward: 0.8532701
+*OnActionReceived * Accel: 0 Steering: 0
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8685934
+total direction change reward: 0 total angle change reward: 0.8685934
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8561779
+total direction change reward: 0 total angle change reward: 0.8561779
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8544807
+total direction change reward: 0 total angle change reward: 0.8544807
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8649991
+total direction change reward: 0 total angle change reward: 0.8649991
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8677074
+total direction change reward: 0 total angle change reward: 0.8677074
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8559092
+total direction change reward: 0 total angle change reward: 0.8559092
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8494846
+total direction change reward: 0 total angle change reward: 0.8494846
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8640568
+total direction change reward: 0 total angle change reward: 0.8640568
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8664859
+total direction change reward: 0 total angle change reward: 0.8664859
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8684393
+total direction change reward: 0 total angle change reward: 0.8684393
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8577788
+total direction change reward: 0 total angle change reward: 0.8577788
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8630626
+total direction change reward: 0 total angle change reward: 0.8630626
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.857182
+total direction change reward: 0 total angle change reward: 0.857182
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8647704
+total direction change reward: 0 total angle change reward: 0.8647704
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8639632
+total direction change reward: 0 total angle change reward: 0.8639632
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8616297
+total direction change reward: 0 total angle change reward: 0.8616297
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8519594
+total direction change reward: 0 total angle change reward: 0.8519594
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8583038
+total direction change reward: 0 total angle change reward: 0.8583038
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8497595
+total direction change reward: 0 total angle change reward: 0.8497595
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8644032
+total direction change reward: 0 total angle change reward: 0.8644032
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8506485
+total direction change reward: 0 total angle change reward: 0.8506485
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8628567
+total direction change reward: 0 total angle change reward: 0.8628567
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8556315
+total direction change reward: 0 total angle change reward: 0.8556315
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8532216
+total direction change reward: 0 total angle change reward: 0.8532216
+*OnActionReceived * Accel: 0 Steering: 0
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8685495
+total direction change reward: 0 total angle change reward: 0.8685495
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8561301
+total direction change reward: 0 total angle change reward: 0.8561301
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8544325
+total direction change reward: 0 total angle change reward: 0.8544325
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.864954
+total direction change reward: 0 total angle change reward: 0.864954
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8676632
+total direction change reward: 0 total angle change reward: 0.8676632
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8558614
+total direction change reward: 0 total angle change reward: 0.8558614
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.849435
+total direction change reward: 0 total angle change reward: 0.849435
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8640116
+total direction change reward: 0 total angle change reward: 0.8640116
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8664412
+total direction change reward: 0 total angle change reward: 0.8664412
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8683953
+total direction change reward: 0 total angle change reward: 0.8683953
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8577256
+total direction change reward: 0 total angle change reward: 0.8577256
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.863011
+total direction change reward: 0 total angle change reward: 0.863011
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8571286
+total direction change reward: 0 total angle change reward: 0.8571286
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8647193
+total direction change reward: 0 total angle change reward: 0.8647193
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8639119
+total direction change reward: 0 total angle change reward: 0.8639119
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8615776
+total direction change reward: 0 total angle change reward: 0.8615776
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8519045
+total direction change reward: 0 total angle change reward: 0.8519045
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8582508
+total direction change reward: 0 total angle change reward: 0.8582508
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.849704
+total direction change reward: 0 total angle change reward: 0.849704
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.864352
+total direction change reward: 0 total angle change reward: 0.864352
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8505932
+total direction change reward: 0 total angle change reward: 0.8505932
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.862805
+total direction change reward: 0 total angle change reward: 0.862805
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8555777
+total direction change reward: 0 total angle change reward: 0.8555777
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8531671
+total direction change reward: 0 total angle change reward: 0.8531671
+*OnActionReceived * Accel: 0 Steering: 0
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8684995
+total direction change reward: 0 total angle change reward: 0.8684995
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8560765
+total direction change reward: 0 total angle change reward: 0.8560765
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8543784
+total direction change reward: 0 total angle change reward: 0.8543784
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8649029
+total direction change reward: 0 total angle change reward: 0.8649029
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.867613
+total direction change reward: 0 total angle change reward: 0.867613
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8558076
+total direction change reward: 0 total angle change reward: 0.8558076
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8493795
+total direction change reward: 0 total angle change reward: 0.8493795
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8639602
+total direction change reward: 0 total angle change reward: 0.8639602
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8663908
+total direction change reward: 0 total angle change reward: 0.8663908
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8683454
+total direction change reward: 0 total angle change reward: 0.8683454
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8576686
+total direction change reward: 0 total angle change reward: 0.8576686
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8629555
+total direction change reward: 0 total angle change reward: 0.8629555
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8570715
+total direction change reward: 0 total angle change reward: 0.8570715
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8646641
+total direction change reward: 0 total angle change reward: 0.8646641
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8638566
+total direction change reward: 0 total angle change reward: 0.8638566
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8615217
+total direction change reward: 0 total angle change reward: 0.8615217
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8518459
+total direction change reward: 0 total angle change reward: 0.8518459
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8581939
+total direction change reward: 0 total angle change reward: 0.8581939
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8496448
+total direction change reward: 0 total angle change reward: 0.8496448
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8642969
+total direction change reward: 0 total angle change reward: 0.8642969
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8505343
+total direction change reward: 0 total angle change reward: 0.8505343
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8627493
+total direction change reward: 0 total angle change reward: 0.8627493
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8555201
+total direction change reward: 0 total angle change reward: 0.8555201
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8531088
+total direction change reward: 0 total angle change reward: 0.8531088
+*OnActionReceived * Accel: 0 Steering: 0
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8684456
+total direction change reward: 0 total angle change reward: 0.8684456
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.856019
+total direction change reward: 0 total angle change reward: 0.856019
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8543205
+total direction change reward: 0 total angle change reward: 0.8543205
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.864848
+total direction change reward: 0 total angle change reward: 0.864848
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8675588
+total direction change reward: 0 total angle change reward: 0.8675588
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8557501
+total direction change reward: 0 total angle change reward: 0.8557501
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8493202
+total direction change reward: 0 total angle change reward: 0.8493202
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.863905
+total direction change reward: 0 total angle change reward: 0.863905
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8663362
+total direction change reward: 0 total angle change reward: 0.8663362
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8682914
+total direction change reward: 0 total angle change reward: 0.8682914
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8576098
+total direction change reward: 0 total angle change reward: 0.8576098
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8628981
+total direction change reward: 0 total angle change reward: 0.8628981
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8570126
+total direction change reward: 0 total angle change reward: 0.8570126
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8646072
+total direction change reward: 0 total angle change reward: 0.8646072
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8637995
+total direction change reward: 0 total angle change reward: 0.8637995
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8614639
+total direction change reward: 0 total angle change reward: 0.8614639
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8517858
+total direction change reward: 0 total angle change reward: 0.8517858
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8581353
+total direction change reward: 0 total angle change reward: 0.8581353
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8495841
+total direction change reward: 0 total angle change reward: 0.8495841
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8642398
+total direction change reward: 0 total angle change reward: 0.8642398
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8504738
+total direction change reward: 0 total angle change reward: 0.8504738
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8626919
+total direction change reward: 0 total angle change reward: 0.8626919
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8554608
+total direction change reward: 0 total angle change reward: 0.8554608
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8530489
+total direction change reward: 0 total angle change reward: 0.8530489
+*OnActionReceived * Accel: 0 Steering: 0
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8683897
+total direction change reward: 0 total angle change reward: 0.8683897
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8559598
+total direction change reward: 0 total angle change reward: 0.8559598
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8542609
+total direction change reward: 0 total angle change reward: 0.8542609
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.864791
+total direction change reward: 0 total angle change reward: 0.864791
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8675026
+total direction change reward: 0 total angle change reward: 0.8675026
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8556908
+total direction change reward: 0 total angle change reward: 0.8556908
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8492594
+total direction change reward: 0 total angle change reward: 0.8492594
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8638478
+total direction change reward: 0 total angle change reward: 0.8638478
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8662796
+total direction change reward: 0 total angle change reward: 0.8662796
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8682353
+total direction change reward: 0 total angle change reward: 0.8682353
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8575512
+total direction change reward: 0 total angle change reward: 0.8575512
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8628407
+total direction change reward: 0 total angle change reward: 0.8628407
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8569539
+total direction change reward: 0 total angle change reward: 0.8569539
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8645503
+total direction change reward: 0 total angle change reward: 0.8645503
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8637422
+total direction change reward: 0 total angle change reward: 0.8637422
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8614062
+total direction change reward: 0 total angle change reward: 0.8614062
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8517259
+total direction change reward: 0 total angle change reward: 0.8517259
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8580768
+total direction change reward: 0 total angle change reward: 0.8580768
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8495237
+total direction change reward: 0 total angle change reward: 0.8495237
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8641827
+total direction change reward: 0 total angle change reward: 0.8641827
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8504136
+total direction change reward: 0 total angle change reward: 0.8504136
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8626345
+total direction change reward: 0 total angle change reward: 0.8626345
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8554018
+total direction change reward: 0 total angle change reward: 0.8554018
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8529893
+total direction change reward: 0 total angle change reward: 0.8529893
+*OnActionReceived * Accel: 0 Steering: 0
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8683336
+total direction change reward: 0 total angle change reward: 0.8683336
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8559008
+total direction change reward: 0 total angle change reward: 0.8559008
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8542015
+total direction change reward: 0 total angle change reward: 0.8542015
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8647341
+total direction change reward: 0 total angle change reward: 0.8647341
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8674464
+total direction change reward: 0 total angle change reward: 0.8674464
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8556318
+total direction change reward: 0 total angle change reward: 0.8556318
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8491989
+total direction change reward: 0 total angle change reward: 0.8491989
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8637906
+total direction change reward: 0 total angle change reward: 0.8637906
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8662231
+total direction change reward: 0 total angle change reward: 0.8662231
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8681793
+total direction change reward: 0 total angle change reward: 0.8681793
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8574945
+total direction change reward: 0 total angle change reward: 0.8574945
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.862785
+total direction change reward: 0 total angle change reward: 0.862785
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.856897
+total direction change reward: 0 total angle change reward: 0.856897
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8644949
+total direction change reward: 0 total angle change reward: 0.8644949
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8636868
+total direction change reward: 0 total angle change reward: 0.8636868
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8613502
+total direction change reward: 0 total angle change reward: 0.8613502
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.851668
+total direction change reward: 0 total angle change reward: 0.851668
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8580201
+total direction change reward: 0 total angle change reward: 0.8580201
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8494655
+total direction change reward: 0 total angle change reward: 0.8494655
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8641274
+total direction change reward: 0 total angle change reward: 0.8641274
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8503555
+total direction change reward: 0 total angle change reward: 0.8503555
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8625787
+total direction change reward: 0 total angle change reward: 0.8625787
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8553445
+total direction change reward: 0 total angle change reward: 0.8553445
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8529317
+total direction change reward: 0 total angle change reward: 0.8529317
+*OnActionReceived * Accel: 0 Steering: 0
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8682791
+total direction change reward: 0 total angle change reward: 0.8682791
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8558438
+total direction change reward: 0 total angle change reward: 0.8558438
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8541441
+total direction change reward: 0 total angle change reward: 0.8541441
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8646789
+total direction change reward: 0 total angle change reward: 0.8646789
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8673916
+total direction change reward: 0 total angle change reward: 0.8673916
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8555747
+total direction change reward: 0 total angle change reward: 0.8555747
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8491407
+total direction change reward: 0 total angle change reward: 0.8491407
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8637351
+total direction change reward: 0 total angle change reward: 0.8637351
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8661681
+total direction change reward: 0 total angle change reward: 0.8661681
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8681247
+total direction change reward: 0 total angle change reward: 0.8681247
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8574411
+total direction change reward: 0 total angle change reward: 0.8574411
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8627325
+total direction change reward: 0 total angle change reward: 0.8627325
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8568434
+total direction change reward: 0 total angle change reward: 0.8568434
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8644427
+total direction change reward: 0 total angle change reward: 0.8644427
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8636343
+total direction change reward: 0 total angle change reward: 0.8636343
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8612974
+total direction change reward: 0 total angle change reward: 0.8612974
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8516136
+total direction change reward: 0 total angle change reward: 0.8516136
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8579668
+total direction change reward: 0 total angle change reward: 0.8579668
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8494108
+total direction change reward: 0 total angle change reward: 0.8494108
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8640751
+total direction change reward: 0 total angle change reward: 0.8640751
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8503009
+total direction change reward: 0 total angle change reward: 0.8503009
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8625262
+total direction change reward: 0 total angle change reward: 0.8625262
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8552908
+total direction change reward: 0 total angle change reward: 0.8552908
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8528775
+total direction change reward: 0 total angle change reward: 0.8528775
+*OnActionReceived * Accel: 0 Steering: 0
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8682275
+total direction change reward: 0 total angle change reward: 0.8682275
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8557901
+total direction change reward: 0 total angle change reward: 0.8557901
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8540902
+total direction change reward: 0 total angle change reward: 0.8540902
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8646266
+total direction change reward: 0 total angle change reward: 0.8646266
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8673399
+total direction change reward: 0 total angle change reward: 0.8673399
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8555209
+total direction change reward: 0 total angle change reward: 0.8555209
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8490859
+total direction change reward: 0 total angle change reward: 0.8490859
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8636828
+total direction change reward: 0 total angle change reward: 0.8636828
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8661162
+total direction change reward: 0 total angle change reward: 0.8661162
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8680732
+total direction change reward: 0 total angle change reward: 0.8680732
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.857392
+total direction change reward: 0 total angle change reward: 0.857392
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8626842
+total direction change reward: 0 total angle change reward: 0.8626842
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8567942
+total direction change reward: 0 total angle change reward: 0.8567942
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8643947
+total direction change reward: 0 total angle change reward: 0.8643947
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8635862
+total direction change reward: 0 total angle change reward: 0.8635862
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.861249
+total direction change reward: 0 total angle change reward: 0.861249
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8515637
+total direction change reward: 0 total angle change reward: 0.8515637
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8579178
+total direction change reward: 0 total angle change reward: 0.8579178
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8493606
+total direction change reward: 0 total angle change reward: 0.8493606
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8640269
+total direction change reward: 0 total angle change reward: 0.8640269
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8502508
+total direction change reward: 0 total angle change reward: 0.8502508
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8624779
+total direction change reward: 0 total angle change reward: 0.8624779
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8552414
+total direction change reward: 0 total angle change reward: 0.8552414
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8528278
+total direction change reward: 0 total angle change reward: 0.8528278
+*OnActionReceived * Accel: 0 Steering: 0
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.86818
+total direction change reward: 0 total angle change reward: 0.86818
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8557407
+total direction change reward: 0 total angle change reward: 0.8557407
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8540406
+total direction change reward: 0 total angle change reward: 0.8540406
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8645787
+total direction change reward: 0 total angle change reward: 0.8645787
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8672923
+total direction change reward: 0 total angle change reward: 0.8672923
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8554716
+total direction change reward: 0 total angle change reward: 0.8554716
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8490356
+total direction change reward: 0 total angle change reward: 0.8490356
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8636346
+total direction change reward: 0 total angle change reward: 0.8636346
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8660684
+total direction change reward: 0 total angle change reward: 0.8660684
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8680257
+total direction change reward: 0 total angle change reward: 0.8680257
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8573481
+total direction change reward: 0 total angle change reward: 0.8573481
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.862641
+total direction change reward: 0 total angle change reward: 0.862641
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8567504
+total direction change reward: 0 total angle change reward: 0.8567504
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8643517
+total direction change reward: 0 total angle change reward: 0.8643517
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8635432
+total direction change reward: 0 total angle change reward: 0.8635432
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8612056
+total direction change reward: 0 total angle change reward: 0.8612056
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8515192
+total direction change reward: 0 total angle change reward: 0.8515192
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.857874
+total direction change reward: 0 total angle change reward: 0.857874
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8493158
+total direction change reward: 0 total angle change reward: 0.8493158
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8639839
+total direction change reward: 0 total angle change reward: 0.8639839
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8502061
+total direction change reward: 0 total angle change reward: 0.8502061
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8624347
+total direction change reward: 0 total angle change reward: 0.8624347
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8551973
+total direction change reward: 0 total angle change reward: 0.8551973
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8527834
+total direction change reward: 0 total angle change reward: 0.8527834
+*OnActionReceived * Accel: 0 Steering: 0
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8681376
+total direction change reward: 0 total angle change reward: 0.8681376
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8556967
+total direction change reward: 0 total angle change reward: 0.8556967
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8539963
+total direction change reward: 0 total angle change reward: 0.8539963
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8645356
+total direction change reward: 0 total angle change reward: 0.8645356
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8672497
+total direction change reward: 0 total angle change reward: 0.8672497
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8554275
+total direction change reward: 0 total angle change reward: 0.8554275
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8489909
+total direction change reward: 0 total angle change reward: 0.8489909
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8635916
+total direction change reward: 0 total angle change reward: 0.8635916
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8660256
+total direction change reward: 0 total angle change reward: 0.8660256
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8679832
+total direction change reward: 0 total angle change reward: 0.8679832
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.85731
+total direction change reward: 0 total angle change reward: 0.85731
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8626034
+total direction change reward: 0 total angle change reward: 0.8626034
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.856712
+total direction change reward: 0 total angle change reward: 0.856712
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8643142
+total direction change reward: 0 total angle change reward: 0.8643142
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8635056
+total direction change reward: 0 total angle change reward: 0.8635056
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8611677
+total direction change reward: 0 total angle change reward: 0.8611677
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8514805
+total direction change reward: 0 total angle change reward: 0.8514805
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8578359
+total direction change reward: 0 total angle change reward: 0.8578359
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8492769
+total direction change reward: 0 total angle change reward: 0.8492769
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8639464
+total direction change reward: 0 total angle change reward: 0.8639464
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8501673
+total direction change reward: 0 total angle change reward: 0.8501673
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.862397
+total direction change reward: 0 total angle change reward: 0.862397
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8551589
+total direction change reward: 0 total angle change reward: 0.8551589
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8527448
+total direction change reward: 0 total angle change reward: 0.8527448
+*OnActionReceived * Accel: 0 Steering: 0
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8681005
+total direction change reward: 0 total angle change reward: 0.8681005
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8556584
+total direction change reward: 0 total angle change reward: 0.8556584
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8539578
+total direction change reward: 0 total angle change reward: 0.8539578
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8644982
+total direction change reward: 0 total angle change reward: 0.8644982
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8672126
+total direction change reward: 0 total angle change reward: 0.8672126
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8553892
+total direction change reward: 0 total angle change reward: 0.8553892
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8489519
+total direction change reward: 0 total angle change reward: 0.8489519
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.863554
+total direction change reward: 0 total angle change reward: 0.863554
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8659884
+total direction change reward: 0 total angle change reward: 0.8659884
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8679461
+total direction change reward: 0 total angle change reward: 0.8679461
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8572777
+total direction change reward: 0 total angle change reward: 0.8572777
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8625715
+total direction change reward: 0 total angle change reward: 0.8625715
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8566798
+total direction change reward: 0 total angle change reward: 0.8566798
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8642825
+total direction change reward: 0 total angle change reward: 0.8642825
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8634738
+total direction change reward: 0 total angle change reward: 0.8634738
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8611358
+total direction change reward: 0 total angle change reward: 0.8611358
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8514478
+total direction change reward: 0 total angle change reward: 0.8514478
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8578037
+total direction change reward: 0 total angle change reward: 0.8578037
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.849244
+total direction change reward: 0 total angle change reward: 0.849244
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8639147
+total direction change reward: 0 total angle change reward: 0.8639147
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8501346
+total direction change reward: 0 total angle change reward: 0.8501346
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8623651
+total direction change reward: 0 total angle change reward: 0.8623651
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8551264
+total direction change reward: 0 total angle change reward: 0.8551264
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8527122
+total direction change reward: 0 total angle change reward: 0.8527122
+*OnActionReceived * Accel: 0 Steering: 0
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8680691
+total direction change reward: 0 total angle change reward: 0.8680691
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.855626
+total direction change reward: 0 total angle change reward: 0.855626
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8539253
+total direction change reward: 0 total angle change reward: 0.8539253
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8644665
+total direction change reward: 0 total angle change reward: 0.8644665
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8671811
+total direction change reward: 0 total angle change reward: 0.8671811
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8553568
+total direction change reward: 0 total angle change reward: 0.8553568
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.848919
+total direction change reward: 0 total angle change reward: 0.848919
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8635222
+total direction change reward: 0 total angle change reward: 0.8635222
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8659567
+total direction change reward: 0 total angle change reward: 0.8659567
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8679147
+total direction change reward: 0 total angle change reward: 0.8679147
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8572514
+total direction change reward: 0 total angle change reward: 0.8572514
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8625456
+total direction change reward: 0 total angle change reward: 0.8625456
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8566535
+total direction change reward: 0 total angle change reward: 0.8566535
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8642567
+total direction change reward: 0 total angle change reward: 0.8642567
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8634479
+total direction change reward: 0 total angle change reward: 0.8634479
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8611097
+total direction change reward: 0 total angle change reward: 0.8611097
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8514212
+total direction change reward: 0 total angle change reward: 0.8514212
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8577774
+total direction change reward: 0 total angle change reward: 0.8577774
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8492173
+total direction change reward: 0 total angle change reward: 0.8492173
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8638887
+total direction change reward: 0 total angle change reward: 0.8638887
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8501078
+total direction change reward: 0 total angle change reward: 0.8501078
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8623391
+total direction change reward: 0 total angle change reward: 0.8623391
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8551001
+total direction change reward: 0 total angle change reward: 0.8551001
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8526856
+total direction change reward: 0 total angle change reward: 0.8526856
+*OnActionReceived * Accel: 0 Steering: 0
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8680435
+total direction change reward: 0 total angle change reward: 0.8680435
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8555996
+total direction change reward: 0 total angle change reward: 0.8555996
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8538988
+total direction change reward: 0 total angle change reward: 0.8538988
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8644407
+total direction change reward: 0 total angle change reward: 0.8644407
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8671554
+total direction change reward: 0 total angle change reward: 0.8671554
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8553303
+total direction change reward: 0 total angle change reward: 0.8553303
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8488923
+total direction change reward: 0 total angle change reward: 0.8488923
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.8634963
+total direction change reward: 0 total angle change reward: 0.8634963
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.865931
+total direction change reward: 0 total angle change reward: 0.865931
+Direction change rewardX: 0 rewardZ: 0 tot: 0
+Angle to car Reward: 0.867889
+total direction change reward: 0 total angle change reward: 0.867889
+Setting up 4 worker threads for Enlighten.
+  Thread -> id: 3410 -> priority: 1 
+  Thread -> id: de8 -> priority: 1 
+  Thread -> id: 401c -> priority: 1 
+  Thread -> id: 4cbc -> priority: 1 
