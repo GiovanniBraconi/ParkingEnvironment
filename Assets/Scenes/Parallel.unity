@@ -15106,7 +15106,7 @@ PrefabInstance:
     - target: {fileID: 2395270261977727233, guid: d9923927e1c603c47a1d82993ff8f129, type: 3}
       propertyPath: m_Model
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 5022602860645237092, guid: 3dde10eb87301574e801a104e3021b4f, type: 3}
     - target: {fileID: 2395270261977727233, guid: d9923927e1c603c47a1d82993ff8f129, type: 3}
       propertyPath: m_BehaviorType
       value: 0

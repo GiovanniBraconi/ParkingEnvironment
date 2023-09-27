@@ -1,0 +1,29 @@
+{
+    "CarBehaviour": {
+        "checkpoints": [
+            {
+                "steps": 133411,
+                "file_path": "results\\Run22\\CarBehaviour\\CarBehaviour-133411.onnx",
+                "reward": 51.33667549961492,
+                "creation_time": 1695806479.006061,
+                "auxillary_file_paths": [
+                    "results\\Run22\\CarBehaviour\\CarBehaviour-133411.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 133411,
+            "file_path": "results\\Run22\\CarBehaviour.onnx",
+            "reward": 51.33667549961492,
+            "creation_time": 1695806479.006061,
+            "auxillary_file_paths": [
+                "results\\Run22\\CarBehaviour\\CarBehaviour-133411.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.29.0",
+        "torch_version": "1.13.1+cpu"
+    }
+}
